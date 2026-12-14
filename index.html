@@ -73,6 +73,16 @@ button:focus-visible,.opt:focus-visible{outline:3px solid var(--sky);outline-off
 
 /* sections */
 section.band{padding-block:40px}
+.dl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.dl{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--r-md);color:var(--ink);text-decoration:none;transition:transform .15s}
+.dl:hover{transform:translateY(-3px)}
+.dl:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.dl i{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--c);color:var(--on-accent);font:700 .8rem var(--f-display);font-style:normal}
+.dl div{flex:1;min-width:0}
+.dl b{display:block;font-family:var(--f-display);font-size:1.02rem;line-height:1.2}
+.dl span{font-size:.82rem;color:var(--muted)}
+.dl em{font-style:normal;font-weight:800;font-size:.82rem;color:var(--c)}
+
 .band-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px}
 .band-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem)}
 .band-head p{color:var(--muted);max-width:56ch}
@@ -294,6 +304,14 @@ pre.code{margin:16px 0 0;padding:16px;border-radius:var(--r-sm);background:var(-
         <p>Grouped by chapter. Practise one chapter at a time; your results are kept on this device.</p>
       </div>
       <div class="catalog" id="catalog"></div>
+    </section>
+
+    <section class="band" id="downloads">
+      <div class="band-head">
+        <h2>Download the slides</h2>
+        <p dir="rtl">حمّل سلايدات كل فصل كملف PDF للمذاكرة بدون إنترنت.</p>
+      </div>
+      <div class="dl-grid"><a class="dl clay" href="downloads/MIS366-HTML-Part-1.pdf" download style="--c:var(--sky)"><i>PDF</i><div><b>HTML Part 1</b><span>80 slides · 5.8 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-CSS-Part-1.pdf" download style="--c:var(--mint)"><i>PDF</i><div><b>CSS Part 1</b><span>51 slides · 3.7 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-CSS-Part-2.pdf" download style="--c:var(--mint)"><i>PDF</i><div><b>CSS Part 2</b><span>49 slides · 3.6 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-ASPNET-Forms.pdf" download style="--c:var(--tangerine)"><i>PDF</i><div><b>ASP.NET Forms</b><span>41 slides · 2.8 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-ASPNET-Web-Controls.pdf" download style="--c:var(--grape)"><i>PDF</i><div><b>ASP.NET Web Controls</b><span>43 slides · 3.2 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-ASPNET-Validation.pdf" download style="--c:var(--berry)"><i>PDF</i><div><b>ASP.NET Validation</b><span>22 slides · 1.8 MB</span></div><em>Download</em></a><a class="dl clay" href="downloads/MIS366-Connecting-to-a-Database.pdf" download style="--c:var(--sun)"><i>PDF</i><div><b>Connecting to a Database</b><span>24 slides · 1.9 MB</span></div><em>Download</em></a></div>
     </section>
 
     <section class="band split">
